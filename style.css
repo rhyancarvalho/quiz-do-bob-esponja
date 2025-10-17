@@ -1,0 +1,124 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #5ec6fa 0%, #fff475 100%);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quiz-container {
+    background: white;
+    padding: 32px 40px;
+    border-radius: 18px;
+    box-shadow: 0 0 30px #0002;
+    width: 100%;
+    max-width: 420px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+h1 {
+    color: #006bb6;
+    margin-bottom: 16px;
+}
+
+label {
+    font-size: 1.1em;
+}
+
+input[type="text"] {
+    padding: 7px;
+    margin: 12px 0 18px 0;
+    width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+button {
+    background: #ffeb3b;
+    color: #006bb6;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 26px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: background 0.2s;
+}
+
+button:hover:enabled {
+    background: #ffe032;
+}
+
+.hidden {
+    display: none;
+}
+
+#question-number {
+    font-size: 1.2em;
+    color: #009de0;
+    margin-bottom: 6px;
+}
+
+#question-text {
+    font-size: 1.16em;
+    margin: 18px 0 16px 0;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.option-btn {
+    background: #e0f7fa;
+    color: #00796b;
+    border: 1.5px solid #b2ebf2;
+    border-radius: 7px;
+    padding: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.18s, border 0.18s;
+}
+
+.option-btn.selected, .option-btn:active {
+    background: #b2ebf2;
+    border: 2px solid #0097a7;
+    color: #004d40;
+}
+
+#result h2 {
+    color: #009688;
+    margin-bottom: 10px;
+}
+
+#user-result {
+    font-size: 1.1em;
+    margin-bottom: 12px;
+}
+
+#performance-message {
+    font-weight: bold;
+    font-size: 1.15em;
+    margin-bottom: 20px;
+}
+
+canvas {
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+@media (max-width: 500px) {
+    .quiz-container {
+        padding: 16px 6px;
+    }
+    input[type="text"] {
+        width: 95%;
+    }
+}

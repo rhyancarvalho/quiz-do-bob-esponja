@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Bob Esponja</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Quiz do Bob Esponja</h1>
+        <div id="user-form">
+            <label for="username">Digite seu nome:</label>
+            <input type="text" id="username" maxlength="20" required>
+            <button id="start-btn">Iniciar Quiz</button>
+        </div>
+        <div id="quiz" class="hidden">
+            <div id="question-number"></div>
+            <div id="question-text"></div>
+            <div id="options"></div>
+            <button id="next-btn" disabled>Próxima</button>
+        </div>
+        <div id="result" class="hidden">
+            <h2>Resultado</h2>
+            <div id="user-result"></div>
+            <div id="performance-message"></div>
+            <canvas id="resultChart" width="300" height="300"></canvas>
+            <button onclick="location.reload()">Refazer Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
